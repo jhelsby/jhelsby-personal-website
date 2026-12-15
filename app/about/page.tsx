@@ -36,7 +36,7 @@ const experiences: Entry[] = [
     start: "July 2026",
     description: <div>
       <p>
-        Working in the <a href="https://engineering.fb.com/category/data-infrastructure/">AI & Data Infrastructure</a> organisation.
+        Working in the <a href="https://engineering.fb.com/category/data-infrastructure/">Data Infrastructure</a> organisation.
       </p>
     </div>
   },
